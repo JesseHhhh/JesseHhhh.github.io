@@ -69,4 +69,55 @@ footer {
     padding: 10px;
 }
 
+/* Tablet (768px and smaller) */
+@media screen and (max-width: 768px) {
 
+    header {
+        padding: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    main {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    .SEOimage {
+        max-width: 100%;
+    }
+}
+
+/* Mobile (480px and smaller) */
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main {
+        margin: 8px;
+        padding: 12px;
+    }
+
+    .climbingstairs {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    footer {
+        font-size: 13px;
+    }
+}
